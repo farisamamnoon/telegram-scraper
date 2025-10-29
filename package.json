@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "start": "node src/index.js",
+    "export": "node src/index.js"
+  },
+  "dependencies": {
+    "telegram": "^2.19.3",
+    "input": "^1.0.1",
+    "fs-extra": "^11.1.1",
+    "progress": "^2.0.3",
+    "moment": "^2.29.4",
+    "mime-types": "^2.1.35"
+  }
+}

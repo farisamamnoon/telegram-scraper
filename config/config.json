@@ -1,0 +1,15 @@
+{
+    "telegram": {
+        "api_id": "YOUR_API_ID",
+        "api_hash": "YOUR_API_HASH"
+    },
+    "export": {
+        "batch_size": 100,
+        "delay_between_requests": 1000,
+        "max_retries": 3,
+        "export_formats": [
+            "json",
+            "csv"
+        ]
+    }
+}
